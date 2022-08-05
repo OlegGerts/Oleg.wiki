@@ -1,0 +1,1 @@
+![](https://github.com/OlegGerts/Oleg.wiki.git)
